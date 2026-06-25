@@ -1,5 +1,5 @@
 {
-    "experimentalServices": {
+    "services": {
         "frontend": {
             "root": "frontend",
             "routePrefix": "/",
@@ -8,8 +8,8 @@
         "backend": {
             "root": "backend",
             "routePrefix": "/_/backend",
-            "runtime": "python",
-            "entrypoint": "uvicorn main:app --host 0.0.0.0 --port $PORT"
+            "builder": "@vercel/python",
+            "entrypoint": "main.py"
         }
     }
 }
