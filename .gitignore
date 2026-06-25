@@ -1,0 +1,22 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+frontend/package-lock.json
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+
+# Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/venv/
+backend/.venv/
+backend/env/
+backend/*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
