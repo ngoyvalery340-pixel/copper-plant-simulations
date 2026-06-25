@@ -2,14 +2,18 @@
     "services": {
         "frontend": {
             "root": "frontend",
-            "routePrefix": "/",
             "framework": "vite"
         },
         "backend": {
             "root": "backend",
-            "routePrefix": "/_/backend",
             "builder": "@vercel/python",
             "entrypoint": "main.py"
         }
-    }
+    },
+    "routes": [
+        {
+            "src": "/_/backend/(.*)",
+            "dest": "/backend/$1"
+        }
+    ]
 }
